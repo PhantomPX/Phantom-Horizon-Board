@@ -12,6 +12,7 @@ By separating the workloads, the STM32G431 handles GPIO and high-speed analog wh
  - 7 dedicated ADC pins
  - 7 GPIO pins
  - UART expansion pins
+
 **Xiao ESP32-S3**: 
  - Handles 2.4 GHz Wi-Fi/BLE networking
  - SPI & I2C expansion pins
