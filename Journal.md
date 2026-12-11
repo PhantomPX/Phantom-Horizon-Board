@@ -1,5 +1,3 @@
-I forgot to post all the lapse on half-life oops
-
 Lapse (not including hackatime)
 | Time | Lapse link |
 | ---- | ---------- |
