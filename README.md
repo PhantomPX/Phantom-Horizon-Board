@@ -1,9 +1,21 @@
 # Phantom-Horizon-Board
 
-An overpowered dev board with dual MCU, ESP32 for wireless connection and STM32 for GPIOs and ADC pins.
+A dual-mcu devboard that splits real time IO and wireless connectivity across 2 MCUs.
 
-It's a great dev board for testing & prototyping for projects using motors.
-I'll be using the board to prototype my upcoming project [Phantom Strata](https://github.com/PhantomPX/Phantom-Horizon-Board) CNC machine
+Powered by **STM32G431** & **XIAO ESP32 S3**
+
+By separating the workloads, the STM32G431 handles GPIO and high-speed analog while the ESP32 handles connectivity and peripheral expansion.
+
+## ⚡ Features
+
+**STM32G431**: 
+ - 7 dedicated ADC pins
+ - 7 GPIO pins
+ - UART expansion pins
+**Xiao ESP32-S3**: 
+ - Handles 2.4 GHz Wi-Fi/BLE networking
+ - SPI & I2C expansion pins
+ - Flashing the STM32G431 via UART
 
 ## Schematic
 
